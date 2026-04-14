@@ -19,10 +19,10 @@ if ($score >= 80) {
 
 <div class="min-h-screen p-6">
 
-    <div class="max-w-5xl mx-auto bg-white p-8 rounded-2xl shadow-xl">
+    <div class="max-w-5xl mx-auto">
 
         <h2 class="text-3xl font-bold text-center mb-8">
-            🚀 Website Performance Report
+         Website Performance Report
         </h2>
 
         @if(isset($data['error']))
@@ -39,7 +39,7 @@ if ($score >= 80) {
         <canvas id="scoreChart"></canvas>
     </div>
 
-    <p class="mt-3 text-gray-500">Performance Score</p>
+    <p class="mt-3 text-yellow-500">Performance Score</p>
 
     <h3 class="text-xl font-bold mt-1 text-{{ $color }}-600">
         {{ $status }}

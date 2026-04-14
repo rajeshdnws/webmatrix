@@ -8,9 +8,9 @@
                 <div class="shrink-0 flex items-center">
                     <a href="{{ route('dashboard') }}" class="flex items-center space-x-3">
                         <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center">
-                            <span class="text-white font-bold text-lg">RS</span>
+                            <span class="text-white font-bold text-lg">FSF</span>
                         </div>
-                        <span class="text-xl font-bold text-white">RS Orange Tech</span>
+                        <span class="text-xl font-bold text-white">FixSiteFast</span>
                     </a>
                 </div>
 

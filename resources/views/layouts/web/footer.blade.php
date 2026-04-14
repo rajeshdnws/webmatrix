@@ -3,8 +3,8 @@
         <div class="grid gap-12 lg:grid-cols-4">
             <div>
                 <a href="{{ url('/') }}" class="flex items-center gap-3 mb-4 text-lg font-semibold text-white">
-                    <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center">RS</div>
-                    {{ $systemSettings['site_name'] ?? 'RS Orange Tech' }}
+                    <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center">FSF</div>
+                    {{ $systemSettings['site_name'] ?? 'FixSiteFast' }}
                 </a>
                 <p class="text-sm leading-relaxed text-slate-400">
                     Building next-level Adobe Commerce experiences with performance-first development, support, and digital transformation.

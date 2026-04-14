@@ -22,8 +22,8 @@
                 <div class="w-full max-w-md space-y-8">
                     <div class="text-center">
                         <a href="{{ url('/') }}" class="inline-flex items-center justify-center gap-3 text-2xl font-semibold text-white">
-                            <span class="w-10 h-10 bg-orange-500 rounded-xl flex items-center justify-center">RS</span>
-                            RS Orange Tech
+                            <span class="w-10 h-10 bg-orange-500 rounded-xl flex items-center justify-center">FSF</span>
+                            FixSiteFast
                         </a>
                         <p class="mt-4 text-sm text-slate-400">Access your account and manage your Adobe Commerce performance tools.</p>
                     </div>
