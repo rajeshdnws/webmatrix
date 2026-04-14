@@ -1,3 +1,4 @@
+<link rel="stylesheet" href="/style/custom.css">
 <nav x-data="{ open: false }" class="site-header bg-slate-950 border-b border-slate-800">
     <!-- Primary Navigation Menu -->
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -14,23 +15,24 @@
                 </div>
 
                 <!-- Navigation Links -->
-                <div class="hidden space-x-8 sm:-my-px sm:ms-10 sm:flex sm:flex-nowrap">
+                <div class="hidden space-x-8 sm:-my-px sm:ms-10 sm:flex sm:flex-nowrap home-menu">
                     @if(Auth::check())
                         <x-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
                             {{ __('Dashboard') }}
                         </x-nav-link>
                     @else
-                        <x-nav-link :href="url('/')" :active="request()->is('/')">
-                            {{ __('Home') }}
-                        </x-nav-link>
+                       <x-nav-link :href="url('/')" :active="request()->is('/')"
+                      :class="request()->is('/') ? 'text-orange-500 hover:text-orange-300' : 'text-white hover:text-orange-300'">
+                       {{ __('Home') }}
+                       </x-nav-link>
                     @endif
-                    <a href="#services" class="text-white hover:text-orange-300 transition-colors duration-200 px-3 py-2 rounded-md text-sm font-medium">
+                    <a href="#services" class="text-white hover:text-orange-300 transition-colors duration-200 px-1 py-2 rounded-md text-sm font-medium">
                         Services
                     </a>
-                    <a href="#about" class="text-white hover:text-orange-300 transition-colors duration-200 px-3 py-2 rounded-md text-sm font-medium">
+                    <a href="#about" class="text-white hover:text-orange-300 transition-colors duration-200 px-1 py-2 rounded-md text-sm font-medium">
                         About
                     </a>
-                    <a href="#contact" class="text-white hover:text-orange-300 transition-colors duration-200 px-3 py-2 rounded-md text-sm font-medium">
+                    <a href="#contact" class="text-white hover:text-orange-300 transition-colors duration-200 px-1 py-2 rounded-md text-sm font-medium">
                         Contact
                     </a>
                 </div>
@@ -70,8 +72,8 @@
                         </x-slot>
                     </x-dropdown>
                 @else
-                    <a href="{{ route('login') }}" class="text-gray-600 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200">{{ __('Log In') }}</a>
-                    <a href="{{ route('register') }}" class="ms-4 text-gray-600 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200">{{ __('Register') }}</a>
+                    <a href="{{ route('login') }}" class="text-white dark:text-white hover:text-orange-300 dark:hover:text-orange-300">{{ __('Log In') }}</a>
+                    <a href="{{ route('register') }}" class="ms-4 text-white dark:text-white hover:text-orange-300 dark:hover:text-orange-300">{{ __('Register') }}</a>
                 @endif
             </div>
 

@@ -43,7 +43,7 @@
         </div>
 
         <div class="mt-12 border-t border-slate-800 pt-8 text-sm text-slate-500">
-            <p>{{ $systemSettings['copyright'] ?? '© ' . date('Y') . ' Your Company. All rights reserved.' }}</p>
+            <p style="text-align: center;">{{ $systemSettings['copyright'] ?? '© ' . date('Y') . ' Your Company. All rights reserved.' }}</p>
         </div>
     </div>
 </footer>

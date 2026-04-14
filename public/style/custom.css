@@ -1,0 +1,27 @@
+ .analyze-form-inputs {
+    display: table;
+    width: 100%;
+}
+.clearable-input{
+    padding-right: 12px;
+}
+.analyze-form-button, .analyze-form-input {
+    display: table-cell;
+    vertical-align: top;
+     width: 15%;
+}
+.optimize h1 {
+    font-size: 4rem;
+    font-weight: 700;
+}
+.optimize p {
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+.home-menu a {
+    font-size: 1rem;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    flex-direction: column-reverse;
+}

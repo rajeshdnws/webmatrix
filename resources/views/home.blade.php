@@ -5,25 +5,27 @@
     <section class="relative bg-gradient-to-br from-blue-900 via-blue-800 to-indigo-900 text-white overflow-hidden">
         <div class="absolute inset-0 bg-black bg-opacity-20"></div>
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
-            <div class="grid lg:grid-cols-2 gap-12 items-center">
-                <div class="space-y-6 text-white max-w-xl">
-                    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight">{{ $systemSettings['homepage_title'] ?? 'Optimize your site performance with a free audit' }}</h1>
-                    <p class="text-lg text-slate-200">Get a quick performance analysis and insights tailored for your website. Enter a URL to receive a free report instantly.</p>
-                </div>
-                <form method="POST" action="{{ route('analyze') }}" class="space-y-4">
+           <div class="grid gap-4 items-center w-full optimize">
+              
+            <h1>{{ $systemSettings['homepage_title'] ?? 'Optimize your site performance with a free audit' }}</h1>
+            <p>Get a quick performance analysis and insights tailored for your website. Enter a URL to receive a free report instantly.</p>
+                
+<form method="POST" action="{{ route('analyze') }}" class="space-y-4">
     @csrf
-
+<div class="analyze-form-inputs"><div class="clearable-input">
     <input 
         type="text" 
         name="url" 
         placeholder="https://example.com"
-        class="w-full p-3 border rounded-lg"
+        class="w-full p-3 border rounded-lg text-black"
         required
-    ><button type="button" onclick="openModal()" 
+    ></div><div class="analyze-form-button">
+    <button type="button" onclick="openModal()" 
 class="w-full bg-blue-600 text-white p-3 rounded-lg">
     Analyze Website
-</button>
+</button>   </div> </div>
 </form>
+
             </div>
         </div>
         <!-- Background decoration -->
@@ -33,7 +35,7 @@ class="w-full bg-blue-600 text-white p-3 rounded-lg">
 
     <div class="bg-white p-6 rounded-xl w-full max-w-md">
 
-        <h2 class="text-xl font-bold mb-4 text-center">
+        <h2 class="text-lg font-semibold mb-4 text-center text-black font-sans ">
             📩 Get Your Free Report
         </h2>
 
@@ -46,7 +48,7 @@ class="w-full bg-blue-600 text-white p-3 rounded-lg">
                 type="email" 
                 name="email" 
                 placeholder="Enter your email"
-                class="w-full p-3 border rounded-lg mb-4"
+                class="w-full p-3 border rounded-lg mb-4 text-black"
                 required
             >
 
